@@ -1,8 +1,11 @@
-# Shawn Baek
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-design/cover-dark.png">
+  <img src="docs/readme-design/cover.png" width="936" alt="Shawn Baek">
+</picture>
 
 **CTO & iOS/Swift Engineer**
 
-Engineering leader with 14+ years building Apple platform products — from Samsung's Galaxy preloaded apps to scaling a 17-person engineering team as CTO. I design frameworks, ship production apps, and care deeply about performance and developer experience.
+I build Swift tools and frameworks for Apple platforms, and lead the teams that ship them.
 
 ### What I Build
 
@@ -10,7 +13,7 @@ Engineering leader with 14+ years building Apple platform products — from Sams
 - **[Table](https://github.com/ShawnBaek/Table)** — Swift library for beautifully formatted table output
 - **[XRay](https://github.com/ShawnBaek/XRay)** — Visual debugging tool for Apple platform view hierarchies
 - **[Slippery](https://github.com/ShawnBaek/Slippery)** — Custom UICollectionView layout with scroll-based focus effects
-- **[DeviceDetector](https://github.com/ShawnBaek/DeviceDetector)** — Swift library for detecting Apple device models
+- **[DeviceDetector](https://github.com/ShawnBaek/DeviceDetector)** — Keyboard and safe area heights for recent iPhone, iPad and Apple Watch models, measured in advance
 
 ### Highlights
 
