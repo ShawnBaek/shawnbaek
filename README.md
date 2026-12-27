@@ -1,4 +1,7 @@
-# Shawn Baek
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-design/cover-dark.png">
+  <img src="docs/readme-design/cover.png" width="936" alt="Shawn Baek">
+</picture>
 
 **CTO & iOS/Swift Engineer**
 
